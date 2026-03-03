@@ -1,0 +1,91 @@
+@import "tailwindcss";
+
+@theme {
+  /* Premium Crimson Red palette — subtle, warm, luxurious */
+  --color-crimson-50: #FFF5F5;
+  --color-crimson-100: #FFE8E8;
+  --color-crimson-200: #FECACA;
+  --color-crimson-500: #72383D;
+  --color-crimson-600: #5E2F33;
+  --color-crimson-700: #4A2528;
+  --color-crimson-800: #7F1D1D;
+  --color-amber-50: #FFFBEB;
+  --color-amber-100: #FEF3C7;
+  --color-amber-400: #FBBF24;
+  --color-amber-500: #F59E0B;
+  --color-emerald-50: #ECFDF5;
+  --color-emerald-100: #D1FAE5;
+  --color-emerald-500: #10B981;
+  --color-emerald-600: #059669;
+  --color-slate-50: #efe9e1;
+  --color-slate-100: #F3F4F6;
+  --color-slate-200: #E5E7EB;
+  --color-slate-400: #9CA3AF;
+  --color-slate-500: #6B7280;
+  --color-slate-600: #4B5563;
+  --color-slate-800: #1F2937;
+  --color-slate-900: #111827;
+  --font-sans: 'Inter', system-ui, -apple-system, sans-serif;
+}
+
+@layer base {
+  * {
+    -webkit-tap-highlight-color: transparent;
+    -webkit-touch-callout: none;
+    box-sizing: border-box;
+  }
+
+  html {
+    font-family: var(--font-sans);
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    overscroll-behavior: none;
+    overflow: hidden;
+    height: 100%;
+  }
+
+  body {
+    background: #111827;
+    height: 100%;
+    margin: 0;
+    padding: 0;
+    overflow: hidden;
+  }
+
+  input,
+  button,
+  select,
+  textarea {
+    font-family: inherit;
+    outline: none;
+  }
+}
+
+@layer components {
+  .app-container {
+    max-width: 430px;
+    margin: 0 auto;
+    height: 100vh;
+    height: 100dvh;
+    position: relative;
+    overflow: hidden;
+    background: #efe9e1;
+    box-shadow: 0 0 80px rgba(185, 28, 28, 0.12);
+  }
+
+  .screen {
+    position: absolute;
+    inset: 0;
+    overflow-y: auto;
+    overflow-x: hidden;
+    -webkit-overflow-scrolling: touch;
+  }
+
+  .screen::-webkit-scrollbar {
+    display: none;
+  }
+
+  .gradient-header {
+    background: linear-gradient(135deg, #72383D 0%, #5E2F33 50%, #4A2528 100%);
+  }
+}
